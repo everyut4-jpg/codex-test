@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yut's Studio - Development Test</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header>
+    <strong><svg viewBox="0 0 36 36" aria-hidden="true"><path fill="currentColor" d="M0 5h9l8 12-5 8zm14 26L27 5h9L23 31z"/></svg>Yut's Studio</strong>
+    <span class="status">本地运行中</span>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="art">
+        <canvas aria-hidden="true"></canvas>
+        <small>FIG. 01 &nbsp; / &nbsp; PARTICLE FIELD</small>
+      </div>
+      <div class="intro">
+        <div class="tag">STUDIO LAB &nbsp; / &nbsp; 001</div>
+        <h1>Development<br>Test<span>.</span></h1>
+        <p>点击按钮，观察粒子波动与实时计数。</p>
+        <div class="actions">
+          <button id="hit">点击测试 <svg viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button>
+          <button id="motion"><i></i><span>暂停动画</span></button>
+        </div>
+      </div>
+    </section>
+    <section class="panel" aria-label="点击计数器">
+      <div class="label"><svg viewBox="0 0 24 24"><path d="M1 12h6l3-9 4 18 3-9h6"/></svg>点击计数</div>
+      <output>0000</output>
+      <div class="meter" aria-hidden="true"></div>
+      <button id="reset"><svg viewBox="0 0 24 24"><path d="M4 10a8 8 0 1 1 1 7M4 4v6h6"/></svg>重置</button>
+    </section>
+  </main>
+  <footer><span>© Yut's Studio</span><span>HTML &nbsp; / &nbsp; CSS &nbsp; / &nbsp; JS</span></footer>
+</body>
+</html>
